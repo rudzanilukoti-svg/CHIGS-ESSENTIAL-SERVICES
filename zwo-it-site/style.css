@@ -1,0 +1,95 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #0a0f0a;
+  color: #e0ffe0;
+}
+
+.header {
+  background-color: #00c400;
+  padding: 2rem;
+  text-align: center;
+  color: black;
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.navbar {
+  background-color: #0f1f0f;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  border-bottom: 1px solid #00aa00;
+}
+
+.navbar a {
+  color: #00ff00;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.intro, .services, .actions {
+  background-color: #111;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #00aa00;
+  box-shadow: 0 0 15px #00330033;
+}
+
+h2 {
+  color: #00ff00;
+  margin-bottom: 1rem;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed #00aa00;
+}
+
+button {
+  background-color: #00aa00;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  margin: 0.5rem 0;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #00ff00;
+  color: #000;
+}
+
+.footer {
+  background-color: #0c1c0c;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+  border-top: 1px solid #00aa00;
+  margin-top: 2rem;
+}
