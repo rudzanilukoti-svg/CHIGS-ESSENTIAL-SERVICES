@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>AgriConnect</h1>
+        <nav>
+            <a href="#calendar">Seasonal Calendar</a>
+            <a href="#market">Market Demand</a>
+            <a href="#health">Health Guide</a>
+            <a href="#network">Farmer Network</a>
+            <a href="#forecast">Demand Forecast</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="calendar" class="card">
+            <h2>Seasonal Breeding Calendar</h2>
+            <p>Visual timeline showing optimal breeding periods for crops and livestock.</p>
+            <!-- Calendar will be implemented here -->
+        </section>
+
+        <section id="market" class="card">
+            <h2>Market Demand Dashboard</h2>
+            <p>Real-time insights into consumer preferences and retailer demand.</p>
+            <!-- Dashboard will be implemented here -->
+        </section>
+
+        <section id="health" class="card">
+            <h2>Health Management Guide</h2>
+            <div class="tab">
+                <button class="tablinks" onclick="openSeason(event, 'Spring')" id="defaultOpen">Spring</button>
+                <button class="tablinks" onclick="openSeason(event, 'Summer')">Summer</button>
+                <button class="tablinks" onclick="openSeason(event, 'Autumn')">Autumn</button>
+                <button class="tablinks" onclick="openSeason(event, 'Winter')">Winter</button>
+            </div>
+
+            <div id="Spring" class="tabcontent">
+                <h3>Spring Health Guide</h3>
+                <h4>Plants</h4>
+                <ul>
+                    <li><strong>Pest Control:</strong> Monitor for aphids and spider mites.</li>
+                    <li><strong>Fertilization:</strong> Apply a balanced fertilizer to support new growth.</li>
+                </ul>
+                <h4>Animals</h4>
+                <ul>
+                    <li><strong>Vaccinations:</strong> Ensure all livestock are up-to-date on their spring vaccinations.</li>
+                    <li><strong>Parasite Control:</strong> Begin parasite control measures for grazing animals.</li>
+                </ul>
+            </div>
+
+            <div id="Summer" class="tabcontent">
+                <h3>Summer Health Guide</h3>
+                <h4>Plants</h4>
+                <ul>
+                    <li><strong>Watering:</strong> Ensure consistent watering during dry periods.</li>
+                    <li><strong>Fungal Prevention:</strong> Apply fungicides to prevent common summer diseases.</li>
+                </ul>
+                <h4>Animals</h4>
+                <ul>
+                    <li><strong>Heat Stress:</strong> Provide ample shade and fresh water to prevent heat stress.</li>
+                    <li><strong>Fly Control:</strong> Implement fly control measures in barns and pastures.</li>
+                </ul>
+            </div>
+
+            <div id="Autumn" class="tabcontent">
+                <h3>Autumn Health Guide</h3>
+                <h4>Plants</h4>
+                <ul>
+                    <li><strong>Harvesting:</strong> Follow best practices for harvesting to minimize crop damage.</li>
+                    <li><strong>Soil Prep:</strong> Prepare soil for winter with cover crops.</li>
+                </ul>
+                <h4>Animals</h4>
+                <ul>
+                    <li><strong>Nutrition:</strong> Adjust feed rations for the changing season.</li>
+                    <li><strong>Housing:</strong> Prepare winter housing and check for drafts.</li>
+                </ul>
+            </div>
+
+            <div id="Winter" class="tabcontent">
+                <h3>Winter Health Guide</h3>
+                <h4>Plants</h4>
+                <ul>
+                    <li><strong>Frost Protection:</strong> Use frost cloths to protect sensitive plants.</li>
+                    <li><strong>Pruning:</strong> Prune dormant trees and shrubs.</li>
+                </ul>
+                <h4>Animals</h4>
+                <ul>
+                    <li><strong>Health Monitoring:</strong> Monitor for respiratory issues in enclosed spaces.</li>
+                    <li><strong>Water:</strong> Ensure water sources do not freeze.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="network" class="card">
+            <h2>Farmer Network Hub</h2>
+            <p>Connect local and provincial farmers with market segments.</p>
+            <!-- Network hub will be implemented here -->
+        </section>
+
+        <section id="forecast" class="card">
+            <h2>Demand Forecasting</h2>
+            <p>Help farmers decide what to grow based on predicted market needs.</p>
+            <!-- Forecasting tool will be implemented here -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AgriConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
